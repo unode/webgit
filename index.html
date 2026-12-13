@@ -4,10 +4,11 @@
         <meta charset="UTF-8" />
         <meta
             http-equiv="Content-Security-Policy"
-            content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'"
+            content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'"
         />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>webgit</title>
+        <link data-trunk rel="copy-file" href="branding/logo.svg" />
         <link data-trunk rel="css" href="styles.css" />
         <!-- Styles the sandboxed readme frame, not this page. Trunk emits and
              hashes it like any stylesheet; the post-build hook then rewrites

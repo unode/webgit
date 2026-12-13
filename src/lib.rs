@@ -277,7 +277,7 @@ fn app() -> Html {
     // "repositories" for the index; `None` while loading or on error.
     let doc_name: Option<String> = match &*content {
         Content::Repo(b) => Some(repo_path(&b.clone_url)),
-        Content::Index(_) => Some("repositories".to_string()),
+        Content::Index(_) => Some("Repositories".to_string()),
         Content::NotFound { repo, .. } => Some(repo_path(repo)),
         Content::Loading | Content::Error(_) => None,
     };
@@ -350,6 +350,18 @@ fn app() -> Html {
             </div>
 
             <div id="header">
+                <div id="header-top">
+                    <a id="site-brand" href="https://git.legoktm.com/public/webgit.git">
+                        <img
+                            src="/assets/logo.svg"
+                            alt="WebGit Logo"
+                            height="32"
+                        />
+                    </a>
+                    <a id="header-title" href="https://git.legoktm.com">
+                        <span>{ "WebGit Repositories" }</span>
+                    </a>
+                </div>
                 <div id="header-sub">
                     <h1 id="repo-path">
                         <span id="repo-path-name">
